@@ -31,22 +31,29 @@ Resultados: Algo para mostrar
     - Tengo 5000 USD
     - Van a viajar 3 personas
     - SÍ, yo voy a viajar
-Videos de Python
-https://www.youtube.com/watch?v=nKPbfIU442g
-Tools
-1. Install git
+
+
+# Videos de Python
+- https://www.youtube.com/watch?v=nKPbfIU442g
+
+# Tools
+# 1. Install git
 Es un programa para conectarse con GitHub
 
-2. Crear una cuenta en GitHub
+# 2. Crear una cuenta en GitHub
 https://github.com/
 
-3. Conectar Git de mi computador con GitHub en internet:
+# 3. Conectar Git de mi computador con GitHub en internet:
 https://www.youtube.com/watch?v=M9EuntHcQVo
 
-4. Crear un nuevo repositorio
-Reglas para entregar los trabajos y projectos
-1.0 Se debe crear un repositorio por cada proyecto de forma individual.
-1.1. Todos los trabajos se deben crear y entregar en GitHub, dentro de la fecha de entrega estipulada para ese trabajo o proyecto
-1.2. Estos repositorios deben ser creados de forma individual, es decir, cada estudiante debe crear sus repositorios, y siempre va a ser un repositorio diferente por cada trabajo
-1.3. Una vez subido el trabajo, NO se le pueden hacer cambios después de la fecha máxima de entrega. De lo contrario, será una mala nota
+# 4. Crear un nuevo repositorio
+
+# Reglas para entregar los trabajos y projectos
+# 1. Se debe crear un repositorio por cada proyecto de forma individual.
+
+## 1.0. Todos los trabajos se deben crear y entregar en GitHub, dentro de la fecha de entrega estipulada para ese trabajo o proyecto
+## 1.1. Estos repositorios deben ser creados de forma individual, es decir, cada estudiante debe crear sus repositorios, y siempre va a ser un repositorio diferente por cada trabajo
+## 1.2. Una vez subido el trabajo, NO se le pueden hacer cambios después de la fecha máxima de entrega. De lo contrario, será una mala nota
+
+
 Por favor tener en cuenta las reglas anteriores para entregar los trabajos y evitar una mala calificación.
