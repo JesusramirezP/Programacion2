@@ -17,6 +17,17 @@ Que incluye;
             - - : resta
             - * : multiplicacion
             - / : divicion
+
+Que problemas tiene esta versión (v1): BUGS
+    1. No valida que el nombre del producto No sea vacio: Se resuelve en la v2
+    2. No valida que el precio del producto No sea vacio: Se resuelve en la v2
+    3. No se valida que el precio del producto sea numerico* (No se resuelve en la version 2, si no en la version que contenga "Manejo de errores")
+    4. No se valida que el descuento del producto sea numerico* (No se resuelve en la version 2, si no en la version que contenga "Manejo de errores")
+    5. No se valida que el precio del producto sea positivo: Se resuelve en la v2
+    6. No se valida que el descuento del producto sea positivo: se resuelve en la v2
+    7. No se valida que el precio del producto sea menor o igual que el descuento. Es decir, el descuento no puede superar el valor del producto: se resuelve en la v2
+
+
 '''
 
 
