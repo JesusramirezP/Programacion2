@@ -6,6 +6,17 @@ Que incluye;
     - Variables
         - input
         - output
+        - Tipos de variables:
+            - String (str) cadena de texto o cadena de caracteres. Ejemplo: "Hola", "precio es 50", "10"
+            - Numericas (int): 5, 100, 134, -1234
+            - Numericas float (float): 70.5, 83.1235
+            - Boolean (bool): True or False
+            - Objeto: Tipos personalizados
+        - Operadores
+            - + : suma
+            - - : resta
+            - * : multiplicacion
+            - / : divicion
 '''
 
 
@@ -13,9 +24,25 @@ Que incluye;
 print("Ingrese el nombre del producto que va a comparar: ")
 
 #input
-nombre_producto = input()
+nombre_del_producto = input()
 
 #output
-print(f"El producto que quiere compara se llama: {nombre_producto}")
+print("Ingrese el precio del producto que va a comprar: ")
+#input + variable
+precio_del_producto = input()
+precio_del_producto = float(precio_del_producto)
+
+#output
+print("Ingrese el descuento del producto: ")
+
+#input
+descuento = input()
+descuento = float(descuento)
+
+precio_final_del_producto = precio_del_producto - descuento
+
+
+#output
+print(f"El producto que quiere compara se llama: {nombre_del_producto} y tiene un precio de {precio_final_del_producto}")
 
 
