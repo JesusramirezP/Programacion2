@@ -7,14 +7,8 @@ Que incluye;
    
 
 Que problemas tiene esta versión (v2): BUGS
-    1. No valida que el nombre del producto No sea vacio: Se resuelve en la v2
-    2. No valida que el precio del producto No sea vacio: Se resuelve en la v2
-    3. No se valida que el precio del producto sea numerico* (No se resuelve en la version 2, si no en la version que contenga "Manejo de errores")
-    4. No se valida que el descuento del producto sea numerico* (No se resuelve en la version 2, si no en la version que contenga "Manejo de errores")
-    5. No se valida que el precio del producto sea positivo: Se resuelve en la v2
-    6. No se valida que el descuento del producto sea positivo: se resuelve en la v2
-    7. No se valida que el precio del producto sea menor o igual que el descuento. Es decir, el descuento no puede superar el valor del producto: se resuelve en la v2
-
+    1. El trabajo se puede perder, cuando se ingresa mal un valor, el programa termina. El progama no deberia terminar, sino que deberia REPETIR hasta
+    que el valor mal ingresado se ingrese bien. Ciclos (while - for): Se resuelve en la v3
 
 '''
 
@@ -24,26 +18,39 @@ print("Ingrese el nombre del producto que va a comparar: ")
 
 #input
 nombre_del_producto = input()
-if nombre_del_producto == "":
+if nombre_del_producto == "":   #Solucion al BUG Numero 1
     print("ERROR: El nombre del producto no puede ser vacio")
 else:
     #output
     print("Ingrese el precio del producto que va a comprar: ")
+
     #input + variable
     precio_del_producto = input()
-    precio_del_producto = float(precio_del_producto)
+    if precio_del_producto == "":   #Solucion al BUG Numero 2
+        print("ERROR: El precio del producto no puede ser vacio")
+    
+    else: 
+        precio_del_producto = float(precio_del_producto)
+        if precio_del_producto < 0: #Solucion al BUG Numero 5
+            print("ERROR: El precio del producto no puede ser negativo")
+        else:
+            #output
+            print("Ingrese el descuento del producto: ")
+            #input
+            descuento = input()
+            if descuento == "": #Solucion al BUG Numero 6
+                descuento = "0"
 
-    #output
-    print("Ingrese el descuento del producto: ")
+            descuento = float(descuento)
+            if descuento < 0:   #Solucion al BUG Numero 7
+                print("ERROR: El precio del producto no puede ser negativo")
+            else:
+                if precio_del_producto < descuento: #Solucion al BUG Numero 8
+                    print("ERROR: El descuento no puede superar el valor del producto")
+                else:
+                    precio_final_del_producto = precio_del_producto - descuento
 
-    #input
-    descuento = input()
-    descuento = float(descuento)
-
-    precio_final_del_producto = precio_del_producto - descuento
-
-
-    #output
-    print(f"El producto que quiere compara se llama: {nombre_del_producto} y tiene un precio de {precio_final_del_producto}")
+                    #output
+                    print(f"El producto que quiere compara se llama: {nombre_del_producto} y tiene un precio de {precio_final_del_producto}")
 
 
