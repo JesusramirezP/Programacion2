@@ -7,8 +7,8 @@ Que incluye;
    
 
 Que problemas tiene esta versión (v2): BUGS
-    1. El trabajo se puede perder, cuando se ingresa mal un valor, el programa termina. El progama no deberia terminar, sino que deberia REPETIR hasta
-    que el valor mal ingresado se ingrese bien. Ciclos (while - for): Se resuelve en la v3
+    9. El trabajo se puede perder, cuando se ingresa mal un valor, el programa termina. El programa no debería terminar, sino que debería REPETIR hasta
+    que el valor mal ingresado se ingrese bien. CICLOS (while - for): Se resuelve en la v3
 
 '''
 
