@@ -60,17 +60,19 @@ while continuar_llevando_productos == True:
             descuento = input()
             if descuento == "": #Solucion al BUG Numero 6
                 descuento = "0"
-
-            descuento = float(descuento)
-            if descuento < 0:   #Solucion al BUG Numero 7
-                print("ERROR: El descuento del producto no puede ser negativo")
-            else:
-                el_descuento_es_negativo = False
-
-        if precio_del_producto < descuento: #Solucion al BUG Numero 8
-            print("ERROR: El descuento no puede superar el valor del producto")
-        else:
-            el_descuento_es_errado = False
+            try:    #Solucion al BUG 4
+                descuento = float(descuento)
+                if descuento < 0:   #Solucion al BUG Numero 7
+                    print("ERROR: El descuento del producto no puede ser negativo")
+                else:
+                    el_descuento_es_negativo = False
+                if precio_del_producto < descuento: #Solucion al BUG Numero 8
+                    print("ERROR: El descuento no puede superar el valor del producto")
+                    el_descuento_es_negativo = True
+                else:
+                    el_descuento_es_errado = False
+            except:
+                print("ERROR: Para el descuento del producto por favor ingrese sólo números")
 
     precio_final_del_producto = precio_del_producto - descuento
     #output
