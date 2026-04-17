@@ -1,0 +1,1 @@
+Las colas son estructuras FIFO (first )
